@@ -10,7 +10,7 @@ O uso do treinamento de marcha assistida por robô (RAGT), como por exemplo o Lo
 
 Em 2014, Miguel Nicolelis desenvolveu uma interface cérebro-máquina que faz com que pessoas que possuem a marcha comprometida como, por exemplo, paraplégicos, possam andar novamente através da mente. O exoesqueleto BRA-Santos Dumont 1 foi utilizado na abertura da Copa do mundo de 2014, no dia 12 junho, no qual um paraplégico deu o chute inicial na cerimônia [3]. Nicolelis e equipe também desenvolveram um trabalho que teve por objetivo fechar o ciclo de uma interface cérebro-máquina, associada a um estimulo elétrico funcional (FES) [4]. Ambos os trabalhos tiveram a contribuição do ZeroG e Lokomat, para análise de resultados, visto os benefícios proporcionados como controle da descarga do peso e segurança. 
 
-Neste contexto, visa-se o entendimento e desenvolvimento de um algoritmo no qual tem-se como premissa:
+Neste contexto, visto a importância desses equipamentos, visa-se o entendimento e desenvolvimento de um algoritmo no qual tem-se como premissa:
 
 1. Desenvolver um algoritmo que permita a interação usuário máquina
 2 Compreensão e captação de dados dos sensores e atuadores para o funcionamento dos equipamentos
